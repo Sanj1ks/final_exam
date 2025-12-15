@@ -1,0 +1,16 @@
+.contact-part {
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+    background-color: antiquewhite;
+    width: 400px;
+    padding: 20px;
+}
+
+.contact-part__delete-btn {
+    border: 1px;
+    background-color: brown;
+    margin-top: 20px;
+    font: bold;
+    color: aliceblue;
+}
